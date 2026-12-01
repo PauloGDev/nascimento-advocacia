@@ -1,0 +1,128 @@
+{
+  "project": {
+    "name": "Nascimento Advocacia — Divórcio",
+    "displayName": "Nascimento Advocacia",
+    "conversionAction": "WhatsApp",
+    "slug": "nascimento-advocacia-divorcio",
+    "sourceTemplate": "Template 1",
+    "sourceVersion": "1.2.0"
+  },
+  "seo": {
+    "title": "Advogado para Divórcio Online | Nascimento Advocacia",
+    "description": "Divórcio consensual, litigioso ou em cartório, com orientação sobre partilha de bens, guarda e pensão. Atendimento online e sigiloso, desde 2014.",
+    "ogImage": "/og-nascimento-advocacia.jpg",
+    "ogImageAlt": "Brasão dourado e logotipo da Nascimento Advocacia e Consultoria Jurídica sobre fundo grafite",
+    "themeColor": "#232325"
+  },
+  "professional": {
+    "name": "Nascimento Advocacia",
+    "officeName": "Nascimento Advocacia e Consultoria Jurídica",
+    "area": "Direito de Família",
+    "since": "2014",
+    "lawyers": [
+      { "name": "Washington Nascimento", "role": "Advogado", "oab": "" },
+      { "name": "Pablo Nascimento", "role": "Advogado", "oab": "" }
+    ]
+  },
+  "contact": {
+    "whatsapp": "",
+    "whatsappMessage": "Olá! Vim pelo site da Nascimento Advocacia e gostaria de falar sobre meu divórcio.",
+    "email": ""
+  },
+  "location": {
+    "serviceMode": "Atendimento 100% online"
+  },
+  "theme": {
+    "primary": "#c9a24f",
+    "secondary": "#232325",
+    "style": "Institucional, grafite e dourado"
+  },
+  "hero": {
+    "kicker": "Nascimento Advocacia | Direito de Família",
+    "title": "Decidiu se divorciar? O fim do casamento não significa abrir mão dos seus direitos.",
+    "description": "Entenda como formalizar sua separação, preservar seus interesses patrimoniais e resolver as questões relacionadas aos seus filhos, mesmo quando não existe acordo entre as partes.",
+    "cta": "Falar sobre meu divórcio",
+    "microcopy": "Atendimento individualizado, online e sigiloso.",
+    "highlights": ["Desde 2014 na advocacia", "Atendimento 100% online", "Sigilo profissional"]
+  },
+  "pains": {
+    "kicker": "Situações que exigem atenção",
+    "title": "A decisão de se separar já é difícil. As dúvidas sobre o que vem depois podem tornar esse momento ainda mais delicado.",
+    "intro": "Cada família vive uma realidade diferente. Algumas situações exigem atenção especial durante o divórcio.",
+    "items": [
+      { "title": "A outra pessoa não aceita o divórcio?", "text": "A falta de consentimento do seu cônjuge não impede que você formalize a separação." },
+      { "title": "Tem receio de perder o patrimônio que construiu?", "text": "Imóveis, veículos, investimentos e outros bens podem envolver direitos que precisam ser analisados conforme o regime de casamento." },
+      { "title": "Está preocupado com o futuro dos seus filhos?", "text": "Questões relacionadas à guarda, pensão alimentícia e convivência familiar precisam ser consideradas com responsabilidade." },
+      { "title": "Vocês já estão separados, mas continuam casados no papel?", "text": "A formalização do divórcio permite regularizar o estado civil e tratar das questões jurídicas ainda pendentes." },
+      { "title": "Vocês concordam com a separação e desejam formalizar o divórcio?", "text": "Quando existe acordo, é possível avaliar procedimentos adequados para oficializar o fim do casamento." }
+    ],
+    "cta": "Conversar com um advogado"
+  },
+  "services": {
+    "kicker": "Como podemos ajudar",
+    "title": "Mais do que encerrar um casamento, o divórcio envolve decisões importantes para o seu futuro.",
+    "intro": "O acompanhamento jurídico auxilia na compreensão dos seus direitos e na condução das questões familiares e financeiras envolvidas na separação.",
+    "items": [
+      { "title": "Divórcio consensual", "description": "Formalização da separação quando existe acordo entre as partes." },
+      { "title": "Divórcio litigioso", "description": "Acompanhamento jurídico quando existem conflitos ou divergências entre os cônjuges." },
+      { "title": "Divórcio em cartório", "description": "Avaliação da possibilidade de realizar o divórcio extrajudicial, conforme os requisitos legais." },
+      { "title": "Partilha de bens e patrimônio", "description": "Análise dos direitos sobre imóveis, veículos, empresas, investimentos e demais bens." },
+      { "title": "Guarda e pensão alimentícia", "description": "Orientação sobre as responsabilidades familiares, os direitos dos filhos e as obrigações financeiras." }
+    ],
+    "closing": "Cada decisão merece atenção às particularidades da sua família, do seu patrimônio e dos seus direitos.",
+    "cta": "Atendimento jurídico para divórcio"
+  },
+  "authority": {
+    "kicker": "O escritório",
+    "title": "Em um momento de mudanças, contar com orientação jurídica faz a diferença.",
+    "paragraphs": [
+      "Desde 2014, a Nascimento Advocacia atua na orientação e defesa dos interesses de seus clientes, incluindo questões relacionadas ao Direito de Família.",
+      "Sob a condução dos advogados Washington Nascimento e Pablo Nascimento, o escritório oferece atendimento individualizado, respeitando a história, a privacidade e as necessidades de cada pessoa."
+    ],
+    "items": [
+      { "title": "12 anos de advocacia", "text": "Experiência na atuação jurídica desde 2014." },
+      { "title": "Atendimento 100% online", "text": "Acompanhamento jurídico sem necessidade de deslocamento até o escritório." },
+      { "title": "Atendimento individualizado", "text": "Atenção às particularidades de cada caso." },
+      { "title": "Sigilo profissional", "text": "Respeito à sua privacidade e às informações compartilhadas." }
+    ],
+    "cta": "Falar com nossa equipe jurídica"
+  },
+  "faq": {
+    "kicker": "Dúvidas frequentes",
+    "title": "O que você precisa saber antes de formalizar seu divórcio?",
+    "items": [
+      { "question": "Posso me divorciar mesmo que meu cônjuge não queira?", "answer": "Sim. O divórcio é um direito que não depende da autorização da outra pessoa." },
+      { "question": "Preciso dividir todos os bens antes de me divorciar?", "answer": "Não necessariamente. A partilha de bens pode ser realizada posteriormente." },
+      { "question": "Saí de casa. Isso significa que perdi meus direitos sobre os bens?", "answer": "Não automaticamente. Os direitos patrimoniais dependem do regime de casamento e das circunstâncias do caso." },
+      { "question": "É possível realizar o divórcio pela internet?", "answer": "Sim. Dependendo das particularidades do caso e das exigências legais, os procedimentos podem ser realizados a distância." },
+      { "question": "Quanto tempo demora um divórcio?", "answer": "O prazo depende da existência de acordo, das questões envolvidas e dos procedimentos necessários." },
+      { "question": "Como funciona o atendimento?", "answer": "O primeiro contato acontece pelo WhatsApp. A equipe identifica sua necessidade e apresenta as informações sobre o acompanhamento jurídico, os honorários e os próximos passos." }
+    ]
+  },
+  "closing": {
+    "title": "O casamento pode terminar. Seus direitos continuam existindo.",
+    "description": "Conheça os caminhos jurídicos para formalizar seu divórcio e lidar com as decisões que envolvem sua família, seu patrimônio e seu futuro.",
+    "cta": "Falar sobre meu divórcio",
+    "microcopy": "Atendimento online, individualizado e sigiloso."
+  },
+  "footer": {
+    "tagline": "Direito de Família | Desde 2014",
+    "notice": "Conteúdo informativo. Cada caso depende de análise jurídica individualizada.",
+    "copyrightYear": "2026"
+  },
+  "audience": "Pessoas que decidiram se divorciar ou estão separadas de fato e precisam formalizar o divórcio, a partilha de bens, a guarda e a pensão dos filhos",
+  "approval": {
+    "responsible": "Responsável a definir",
+    "approved": false
+  },
+  "pending": [
+    "Número de WhatsApp do escritório (com DDD)",
+    "OAB de Washington Nascimento (UF e número)",
+    "OAB de Pablo Nascimento (UF e número)",
+    "Domínio oficial do site (VITE_SITE_URL)",
+    "Foto profissional de Washington e Pablo Nascimento, com autorização de uso",
+    "Confirmação da licença de uso das 5 fotos de apoio (imagens de banco)",
+    "Revisão e aprovação da Política de Privacidade pelos advogados",
+    "Aprovação final do conteúdo pelo cliente"
+  ]
+}
